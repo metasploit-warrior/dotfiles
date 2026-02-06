@@ -1,0 +1,54 @@
+# secrets / keys
+.ssh/
+.gnupg/
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/*.env
+
+# caches / logs / state
+.cache/
+**/.cache/
+**/Cache/
+**/GPUCache/
+**/logs/
+**/*.log
+
+# VS Code (don't commit actual extensions)
+.vscode/extensions/
+.vscode-insiders/extensions/
+
+
+# VS Code caches / extension downloads (DO NOT COMMIT)
+Code/CachedExtensionVSIXs/
+Code/User/workspaceStorage/
+Code/User/globalStorage/
+Code/User/History/
+Code/logs/
+Code/Cache/
+Code/GPUCache/
+
+# Extensions folders (do not commit binaries)
+.vscode/extensions/
+.vscode-insiders/extensions/
+
+# General caches
+.cache/
+**/.cache/
+# VS Code caches / extension downloads (DO NOT COMMIT)
+Code/CachedExtensionVSIXs/
+Code/User/workspaceStorage/
+Code/User/globalStorage/
+Code/User/History/
+Code/logs/
+Code/Cache/
+Code/GPUCache/
+
+# Extensions folders (do not commit binaries)
+.vscode/extensions/
+.vscode-insiders/extensions/
+
+# General caches
+.cache/
+**/.cache/

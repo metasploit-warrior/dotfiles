@@ -1,0 +1,6 @@
+{
+    "security.workspace.trust.untrustedFiles": "open",
+    "workbench.colorTheme": "Visual Studio Dark - C++",
+    "python.defaultInterpreterPath": "/bin/python",
+    "jdk.telemetry.enabled": false
+}
